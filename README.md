@@ -4,10 +4,10 @@
 Hi🙋 I am a Senior FullStack Engineer with 6+ years of experience building scalable, reliable microservices for data-intensive products.
 
 ### **💻 Builder | 🛠️ Optimizer | 📈 Scaler**
-I thrive on creating new backend services from scratch and improving complex or outdated systems. Comfortable moving between greenfield development and deep refactoring missions.
+I thrive on creating new backend & frontend services from scratch and improving complex or outdated systems. Comfortable moving between greenfield development and deep refactoring missions.
 
 ### **I Excelled💡 At**
-✅ Simplifying complex backend logic and modernizing legacy systems.  
+✅ Simplifying complex backend & frontend logic and modernizing legacy systems.  
 ✅ Building clean, testable, scalable services with modern Java stack.  
 ✅ Designing high-throughput Kafka pipelines and distributed systems.
 
@@ -114,7 +114,7 @@ I thrive on creating new backend services from scratch and improving complex or 
 ---
 
 ## 🎯 **Currently Seeking**
-**Senior Backend Engineer Roles In Following Industries**  
+**Senior FullStack Engineer Roles In Following Industries**  
 🧬 **Healthcare**  
 🌐 **Enterprise SaaS**  
 🏦 **Fintech**  
@@ -123,7 +123,7 @@ I thrive on creating new backend services from scratch and improving complex or 
 
 ## 🤝 **Connect With Me!**
 
-**Are you building scalable backend microservices and need someone who cares about:**  
+**Are you building scalable backend & frontend microservices and need someone who cares about:**  
 🛡️ **System reliability & observability**  
 🏗️ **High performance, robust, maintainable   architecture**  
 📈 **Scalable solutions for growing data**  
