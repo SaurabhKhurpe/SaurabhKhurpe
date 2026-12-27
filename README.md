@@ -1,7 +1,7 @@
 # **Java React Full Stack Specialist**
 
 ## **About**
-Hi🙋 I am a Senior Backend Engineer with 6+ years of experience building scalable, reliable microservices for data-intensive products.
+Hi🙋 I am a Senior FullStack Engineer with 6+ years of experience building scalable, reliable microservices for data-intensive products.
 
 ### **💻 Builder | 🛠️ Optimizer | 📈 Scaler**
 I thrive on creating new backend services from scratch and improving complex or outdated systems. Comfortable moving between greenfield development and deep refactoring missions.
