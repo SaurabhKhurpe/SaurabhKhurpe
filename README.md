@@ -1,4 +1,4 @@
-# **Java Backend Specialist**
+# **Java React Full Stack Specialist**
 
 ## **About**
 Hi🙋 I am a Senior Backend Engineer with 6+ years of experience building scalable, reliable microservices for data-intensive products.
